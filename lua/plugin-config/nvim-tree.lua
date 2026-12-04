@@ -7,7 +7,7 @@ end
 nvim_tree.setup({
   filters = {
     dotfiles = false,
-    custom = {"*.pyc", "*.swp", ".git", ".cache"}
+    custom = {"*.pyc", "*.swp", "^\\.git$", "^\\.cache$"}
   },
   diagnostics = {
     enable = true,
