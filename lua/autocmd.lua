@@ -9,8 +9,7 @@ autocmd("BufEnter", {
   group = myAutoGroup,
   pattern = "*",
   callback = function()
-    vim.opt.formatoptions = vim.opt.formatoptions
-      - "o" -- O and o, don't continue comments
-      + "r" -- But do continue when pressing enter.
+    vim.opt.formatoptions:remove("o") -- O and o, don't continue comments
+    vim.opt.formatoptions:append("r") -- But do continue when pressing enter.
   end,
 })
