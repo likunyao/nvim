@@ -10,8 +10,8 @@ local opt = {
 local map = vim.api.nvim_set_keymap
 
 map("i", "jk", "<esc>", opt)
-map("n", "<leader><leader>i", ":PackerInstall<cr>", opt)
-map("n", "<leader><leader>s", ":PackerSync<cr>", opt)
+map("n", "<leader><leader>i", ":Lazy install<cr>", opt)
+map("n", "<leader><leader>s", ":Lazy sync<cr>", opt)
 map("n", "<f12>", ":nohlsearch<cr>", opt)
 map("n", "<leader>s", ":CocCommand clangd.switchSourceHeader<cr>", opt)
 
